@@ -194,6 +194,10 @@ export async function getSiteContent(): Promise<SanitySiteContent> {
       "Deloitte",
       "Commercial Bank International",
       "CBI",
+      "SMIB",
+      "Bank of Ceylon",
+      "BOC",
+      "Loadstar",
     ]);
 
     const hasLegacyClientLogos = rawClientLogos.some(

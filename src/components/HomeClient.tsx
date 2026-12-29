@@ -1372,7 +1372,7 @@ export default function HomeClient({
 
           {/* Right Column (Logos - 55%) */}
           <div className="flex flex-col justify-center bg-[#e2e8f0] lg:bg-transparent py-10 px-6 sm:px-10 lg:py-16 xl:py-20 lg:pl-20 xl:pl-28 lg:pr-0">
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-x-8 sm:gap-x-12 lg:gap-x-14 xl:gap-x-16 gap-y-8 sm:gap-y-10 lg:gap-y-12 items-center justify-items-center w-full">
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-8 sm:gap-x-12 lg:gap-x-14 xl:gap-x-16 gap-y-8 sm:gap-y-10 lg:gap-y-12 items-center justify-items-center w-full">
               {cms.settings.clientLogos.map((client, idx) => (
                 <div key={idx} className="flex items-center justify-center">
                   {client.imageUrl ? (
