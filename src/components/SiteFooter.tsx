@@ -47,8 +47,8 @@ const CONTACT_OFFICES: Array<{
   {
     country: "Maldives",
     addressLines: [
-      "Sunil Fernando & Associates Maldives Pvt Ltd,",
-      "Malé City, Republic of Maldives",
+      "Coral Wood, Fareedhee Magu,",
+      "K. Male. Maldives",
     ],
     email: "Email: info@sunilfernando.com",
     emailHref: "mailto:info@sunilfernando.com",

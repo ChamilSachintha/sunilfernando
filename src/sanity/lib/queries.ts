@@ -308,6 +308,7 @@ export async function getSiteContent(): Promise<SanitySiteContent> {
                 if (countryUpper.includes("MALDIVES")) {
                   return {
                     ...office,
+                    address: "Coral Wood, Fareedhee Magu, K. Male. Maldives",
                     phoneDisplay: undefined,
                     phoneHref: undefined,
                     email: office.email || "info@sunilfernando.com",

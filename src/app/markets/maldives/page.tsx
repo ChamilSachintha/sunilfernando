@@ -43,7 +43,7 @@ export default async function MaldivesMarketPage() {
         "Hospitality Plant, Machinery & Marine Assets",
         "IFRS Financial Reporting & Impairment Audits",
       ]}
-      officeAddress="Sunil Fernando & Associates Maldives Pvt Ltd, Malé City, Republic of Maldives"
+      officeAddress="Coral Wood, Fareedhee Magu, K. Male. Maldives"
       email="info@sunilfernando.com"
       accreditations={["RICS RED BOOK", "IVS STANDARDS", "HOSPITALITY SPECIALISTS"]}
     />

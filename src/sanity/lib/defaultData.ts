@@ -175,8 +175,7 @@ export const DEFAULT_SITE_CONTENT: SanitySiteContent = {
       {
         country: "MALDIVES",
         flagUrl: "/flag-mv.png",
-        address:
-          "Sunil Fernando & Associates Maldives Pvt Ltd, Malé City, Republic of Maldives",
+        address: "Coral Wood, Fareedhee Magu, K. Male. Maldives",
         email: "info@sunilfernando.com",
       },
       {
