@@ -227,7 +227,7 @@ export default function SiteFooter(_props: {
           ©2027 SUNIL FERNANDO &amp; ASSOCIATES (PVT) LTD. ALL RIGHTS RESERVED.
         </span>
         <span className="mt-2 sm:mt-0">
-          REGULATED BY RICS, IVSL &amp; RERA
+          REGULATED BY RERA, RICS &amp; IVSL
         </span>
       </div>
     </footer>
