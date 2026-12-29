@@ -224,7 +224,7 @@ export default function SiteFooter(_props: {
       {/* Bottom copyright line */}
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 border-t border-white/20 pt-8 flex flex-col sm:flex-row justify-between items-center text-[10px] font-avenir font-bold tracking-widest text-[#0c2340] uppercase text-center sm:text-left">
         <span>
-          © 2026 SUNIL FERNANDO &amp; ASSOCIATES (PVT) LTD. ALL RIGHTS RESERVED.
+          ©2027 SUNIL FERNANDO &amp; ASSOCIATES (PVT) LTD. ALL RIGHTS RESERVED.
         </span>
         <span className="mt-2 sm:mt-0">
           REGULATED BY RICS, IVSL &amp; RERA
