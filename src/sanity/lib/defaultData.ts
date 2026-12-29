@@ -176,6 +176,8 @@ export const DEFAULT_SITE_CONTENT: SanitySiteContent = {
         country: "MALDIVES",
         flagUrl: "/flag-mv.png",
         address: "Coral Wood, Fareedhee Magu, K. Male. Maldives",
+        phoneDisplay: "+960 799 7955",
+        phoneHref: "+9607997955",
         email: "info@sunilfernando.com",
       },
       {

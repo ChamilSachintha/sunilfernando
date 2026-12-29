@@ -44,6 +44,8 @@ export default async function MaldivesMarketPage() {
         "IFRS Financial Reporting & Impairment Audits",
       ]}
       officeAddress="Coral Wood, Fareedhee Magu, K. Male. Maldives"
+      phoneDisplay="+960 799 7955"
+      phoneHref="+9607997955"
       email="info@sunilfernando.com"
       accreditations={["RICS RED BOOK", "IVS STANDARDS", "HOSPITALITY SPECIALISTS"]}
     />

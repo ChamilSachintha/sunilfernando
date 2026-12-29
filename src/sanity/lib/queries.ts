@@ -309,8 +309,8 @@ export async function getSiteContent(): Promise<SanitySiteContent> {
                   return {
                     ...office,
                     address: "Coral Wood, Fareedhee Magu, K. Male. Maldives",
-                    phoneDisplay: undefined,
-                    phoneHref: undefined,
+                    phoneDisplay: "+960 799 7955",
+                    phoneHref: "+9607997955",
                     email: office.email || "info@sunilfernando.com",
                   };
                 }

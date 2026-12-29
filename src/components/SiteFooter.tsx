@@ -50,6 +50,8 @@ const CONTACT_OFFICES: Array<{
       "Coral Wood, Fareedhee Magu,",
       "K. Male. Maldives",
     ],
+    phone: "Tel: +960 799 7955",
+    phoneHref: "tel:+9607997955",
     email: "Email: info@sunilfernando.com",
     emailHref: "mailto:info@sunilfernando.com",
   },
