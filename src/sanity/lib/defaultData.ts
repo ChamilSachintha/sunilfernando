@@ -461,5 +461,21 @@ export const DEFAULT_SITE_CONTENT: SanitySiteContent = {
       image: "/mohamed-hilmy.png",
       order: 5,
     },
+    {
+      _id: "team-7",
+      name: "Buddhika Medagedara",
+      designation: "Director - Valuation & Advisory",
+      credentials: "AIV(SL), BSc",
+      image: "/buddhika-medagedara.png",
+      order: 6,
+    },
+    {
+      _id: "team-8",
+      name: "Nilanga Fernando",
+      designation: "Director - Valuation & Advisory",
+      credentials: "AIV(SL), BSc",
+      image: "/nilanga-fernando.png",
+      order: 7,
+    },
   ],
 };

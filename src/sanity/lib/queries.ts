@@ -472,14 +472,26 @@ export async function getSiteContent(): Promise<SanitySiteContent> {
         Array.isArray(raw.caseStudies) && raw.caseStudies.length > 0
           ? raw.caseStudies
           : DEFAULT_SITE_CONTENT.caseStudies,
-      teamMembers:
-        Array.isArray(raw.teamMembers) && raw.teamMembers.length > 0
-          ? raw.teamMembers
-              .filter(
-                (m: { name?: string }) =>
-                  !(m.name || "").toLowerCase().includes("vicks")
-              )
-              .map((m: { _id: string; name: string; designation: string; credentials?: string; image: string; linkedinUrl?: string; order: number }) => {
+      teamMembers: (() => {
+        if (!Array.isArray(raw.teamMembers) || raw.teamMembers.length === 0) {
+          return DEFAULT_SITE_CONTENT.teamMembers;
+        }
+
+        const mappedMembers = raw.teamMembers
+          .filter(
+            (m: { name?: string }) =>
+              !(m.name || "").toLowerCase().includes("vicks")
+          )
+          .map(
+            (m: {
+              _id: string;
+              name: string;
+              designation: string;
+              credentials?: string;
+              image: string;
+              linkedinUrl?: string;
+              order: number;
+            }) => {
               const lowerName = (m.name || "").toLowerCase();
               const profileOverride = lowerName.includes("sunil fernando")
                 ? {
@@ -496,10 +508,15 @@ export async function getSiteContent(): Promise<SanitySiteContent> {
                     designation: "Co-Founder & Managing Director",
                     credentials: "MBA (Edin), MRICS",
                     linkedinUrl:
-                      m.linkedinUrl || "https://www.linkedin.com/in/manjufernando/",
+                      m.linkedinUrl ||
+                      "https://www.linkedin.com/in/manjufernando/",
                   }
                 : lowerName.includes("dilshan perera")
-                ? { name: "Dilshan Perera", designation: "Executive Director", credentials: "MBA (WSU)" }
+                ? {
+                    name: "Dilshan Perera",
+                    designation: "Executive Director",
+                    credentials: "MBA (WSU)",
+                  }
                 : lowerName.includes("nalin seneviratne")
                 ? {
                     name: "Nalin Seneviratne",
@@ -510,7 +527,23 @@ export async function getSiteContent(): Promise<SanitySiteContent> {
                       "https://www.linkedin.com/in/nalin-seneviratne-53babb18/",
                   }
                 : lowerName.includes("hilmy")
-                ? { name: "Mohamed Hilmy", designation: "Director - Maldives", credentials: "LLB(Hons), LLM" }
+                ? {
+                    name: "Mohamed Hilmy",
+                    designation: "Director - Maldives",
+                    credentials: "LLB(Hons), LLM",
+                  }
+                : lowerName.includes("buddhika medagedara")
+                ? {
+                    name: "Buddhika Medagedara",
+                    designation: "Director - Valuation & Advisory",
+                    credentials: "AIV(SL), BSc",
+                  }
+                : lowerName.includes("nilanga fernando")
+                ? {
+                    name: "Nilanga Fernando",
+                    designation: "Director - Valuation & Advisory",
+                    credentials: "AIV(SL), BSc",
+                  }
                 : {};
 
               return {
@@ -522,6 +555,10 @@ export async function getSiteContent(): Promise<SanitySiteContent> {
                   ? "/manju-fernando.png"
                   : lowerName.includes("dilshan perera")
                   ? "/dilshan-perera.png"
+                  : lowerName.includes("buddhika medagedara")
+                  ? "/buddhika-medagedara.png"
+                  : lowerName.includes("nilanga fernando")
+                  ? "/nilanga-fernando.png"
                   : lowerName.includes("hilmy") &&
                     (!m.image ||
                       m.image.includes("avatar-placeholder") ||
@@ -529,8 +566,20 @@ export async function getSiteContent(): Promise<SanitySiteContent> {
                   ? "/mohamed-hilmy.png"
                   : optimizeSanityImageUrl(m.image, 600),
               };
-            })
-          : DEFAULT_SITE_CONTENT.teamMembers,
+            }
+          );
+
+        const existingNames = new Set(
+          mappedMembers.map((m: { name?: string }) => (m.name || "").toLowerCase())
+        );
+        const requiredTeamAdditions = DEFAULT_SITE_CONTENT.teamMembers.filter(
+          (m) =>
+            (m.name === "Buddhika Medagedara" || m.name === "Nilanga Fernando") &&
+            !existingNames.has(m.name.toLowerCase())
+        );
+
+        return [...mappedMembers, ...requiredTeamAdditions];
+      })(),
     };
   } catch (err) {
     console.warn("Sanity fetch fallback to default content:", err);
