@@ -121,6 +121,7 @@ export default function SiteFooter(_props: {
             </p>
 
             <div className="flex justify-center md:justify-start gap-2 pt-2">
+              <span className="border border-white/40 px-3 py-1 text-[10px] font-barlow font-normal tracking-widest text-white">RERA</span>
               <span className="border border-white/40 px-3 py-1 text-[10px] font-barlow font-normal tracking-widest text-white">RICS</span>
               <span className="border border-white/40 px-3 py-1 text-[10px] font-barlow font-normal tracking-widest text-white">IVSL</span>
             </div>
